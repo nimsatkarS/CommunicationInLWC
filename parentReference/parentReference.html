@@ -1,0 +1,50 @@
+<template>
+<!--     
+    //LWC QuerySelector & QuerySelectorAll 
+<lightning-layout horizontal-align="center">
+    <lightning-layout-item>
+        <c-childe-reference></c-childe-reference>
+    </lightning-layout-item>
+    </lightning-layout>
+
+    <lightning-layout horizontal-align="center">
+    <lightning-layout-item>
+        <c-childe-reference first-name="Aniket" last-name="sontake"></c-childe-reference>
+    </lightning-layout-item>
+    </lightning-layout>
+
+    <lightning-layout horizontal-align="center" class="slds-m-around_small">
+        <lightning-layout-item>
+            <lightning-button label="Get Value" variant="brand" onclick={getValue}></lightning-button>
+        </lightning-layout-item>
+    </lightning-layout>
+
+    <img></img> -->
+
+    <!-- LWC REF  -->
+     <lightning-layout horizontal-align="center">
+    <lightning-layout-item>
+        <c-childe-reference lwc:ref="cmp1"></c-childe-reference>
+    </lightning-layout-item>
+    </lightning-layout>
+
+    <lightning-layout horizontal-align="center">
+    <lightning-layout-item>
+        <c-childe-reference lwc:ref="cmp2" first-name="Aniket" last-name="sontake"></c-childe-reference>
+    </lightning-layout-item>
+    </lightning-layout>
+
+    <lightning-layout horizontal-align="center" class="slds-m-around_small">
+        <lightning-layout-item>
+            <lightning-button label="Get Value" variant="brand" onclick={getValue}></lightning-button>
+        </lightning-layout-item>
+    </lightning-layout>
+
+    <!-- access child component -->
+     <lightning-layout>
+        <lightning-layout-item>
+            <c-childe-reference message={parentMessage}></c-childe-reference>
+        </lightning-layout-item>
+     </lightning-layout>
+
+</template>

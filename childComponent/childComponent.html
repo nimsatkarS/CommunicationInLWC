@@ -1,0 +1,56 @@
+<template>
+
+    <lightning-layout class="slds-box slds-m-around_medium" horizontal-align="center" multiple-rows>
+        <lightning-layout-item>
+            <lightning-layout horizontal-align="center">
+        <lightning-layout-item padding="around-small" size="3">
+            <lightning-input type="text" placeholder="Name" value={firstName} onchange={handleFirstNameEvent}></lightning-input>
+        </lightning-layout-item>
+        <lightning-layout-item padding="around-small" size="3">
+            <lightning-input  type="email" placeholder="Email" value={email} onchange={handleEmailEvent}></lightning-input>
+        </lightning-layout-item>
+        <lightning-layout-item padding="around-small" size="3">
+            <lightning-input type="tel" placeholder="Phone" value={phone} onchange={handlePhoneEvent}></lightning-input>
+        </lightning-layout-item>
+            </lightning-layout>
+        </lightning-layout-item>
+
+        
+
+        <!-- Address Layout Item -->
+          <lightning-layout horizontal-align="center" multiple-rows>
+          <lightning-input-address address-label="Address" street-label="Street" city-label="City" country-label="Country" province-label="Province"
+        postal-code-label="PostalCode"
+        required
+        field-level-help="Help Text for inputAddress field" >
+    </lightning-input-address>
+        
+    </lightning-layout>
+    </lightning-layout>
+
+    <div class="slds-box slds-m-top_small slds-theme_shade">
+        <p>👶 Child Component: {name}! (from Child)</p>
+    </div>
+
+
+        <lightning-layout>
+            <lightning-layout-item>
+                <c-parent-component lwc:ref="cmp1"></c-parent-component>
+            </lightning-layout-item>
+        </lightning-layout>
+
+        <lightning-layout>
+            <lightning-layout-item>
+                <c-parent-component lwc:ref="cmp2" first-name="Rahul" last-name="Meshram"></c-parent-component>
+            </lightning-layout-item>
+        </lightning-layout>
+             
+        <lightning-layout>
+            <lightning-layout-item>
+                <lightning-button label="Get Value" variant="brand" onclick={getValue}></lightning-button>
+            </lightning-layout-item>
+        </lightning-layout>
+           
+
+   
+</template> 
